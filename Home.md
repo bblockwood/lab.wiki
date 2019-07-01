@@ -5,7 +5,7 @@ I propose we generally follow [Hunt Allcott's proposed workflow](https://github.
 # Collaboration tools
 Each project will use two primary collaboration tools: GitHub and Dropbox. 
 GitHub is used things which require version control—primarily code and the paper/slides writeups. We will also use GitHub Issues for tracking tasks (see details below). The GitHub directory structure will be:
-* GITHUB/ 
+* GITHUB/ *(Throughout, "GITHUB" is a stand-in for the name of the actual GitHub repo, such as "bblockwood/parking" or "bblockwood/lotteries".)*
   * build/
     * code/
       * SetGlobals.do 
@@ -32,7 +32,7 @@ GitHub is used things which require version control—primarily code and the pap
       * Save .pdf output from paper or slide decks here.
 
 Dropbox is used for sharing notes, records, background literature, and other shared reference material which doesn’t require version control. Directory structure is:
-* DROPBOX/
+* DROPBOX/ *(Throughout, "DROPBOX" is a stand-in for the name of the actual Dropbox shared folder, such as "Parking" or "Lotteries", which may have a different path or folder name on different systems.)*
   * admin/
     * *Contains grant and funding information, this collaboration guide and other reference material.* 
   * data/
