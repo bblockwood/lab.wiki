@@ -1,0 +1,3 @@
+We use GitHub issue tracking to document and discuss project-related tasks. Whenever there is a new task to be done, one can create a new GitHub issue for that task, where progress, comments, and discussion can be posted. Each user can maintain their preferred notification settings—personally, I (Ben) set GitHub to email me each time a comment is logged. I can respond to the comment by replying to the email directly. Moreover, GitHub supports markdown with formatting and linking, which can be used to link to dropbox files, google docs, other supporting documentation, etc. Issues can be easily viewed, searched, and filtered via the GitHub site.
+
+See [this page](https://github.com/gentzkow/template/wiki/Issues) for how to create and manage a GitHub issue. 
