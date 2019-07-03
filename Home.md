@@ -1,10 +1,9 @@
-This wiki collects Ben's proposed practices for collaborating on a project. 
+This wiki collects Ben's proposed practices for collaborating on a project. These practices generally follow [Hunt Allcott's proposed workflow](https://github.com/huntallcott/lab/wiki/Overview) — if there is a question about a procedure that is not outlined below, check that resource first, and if necessary we will include a link or an overriding procedure.
 
-I propose we generally follow [Hunt Allcott's proposed workflow](https://github.com/huntallcott/lab/wiki/Overview), which in turn relies heavily on [Matt Gentzkow's manual](https://github.com/gentzkow/template/wiki). 
+Please see the [[Project organization]] page for an overview of the tools and directory organization we generally use for projects. 
 
-# Collaboration tools
-Each project will use two primary collaboration tools: GitHub and Dropbox. 
-GitHub is used things which require version control—primarily code and the paper/slides writeups. We will also use GitHub Issues for tracking tasks (see details below). The GitHub directory structure will be:
+## Collaboration tools and organization
+Each project will use three primary collaboration tools: GitHub, Dropbox, and Google Docs. GitHub is used things which require version control—primarily code and the paper/slides writeups. We will also use GitHub Issues for tracking tasks (see details below). The GitHub directory structure will be:
 * GITHUB/ *(Throughout, "GITHUB" is a stand-in for the name of the actual GitHub repo, such as "bblockwood/parking" or "bblockwood/lotteries".)*
   * build/
     * code/
