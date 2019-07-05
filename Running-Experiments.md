@@ -34,9 +34,9 @@ In addition, the following documentation is required for a reimbursement:
 
 * **Batch Details**: If the reimbursement request is for **M Turk/Turk Prime**, you must send batch details as an attachment (DO NOT embed them within the email - if they are embedded within the email, they will send the request back asking for attachments only). See below for two examples, one from MTurk and one from Turk Prime.
 
-[//Images/MTurk Batch Details.png]
+[[Images/MTurk Batch Details.png]]
 
-[//Images/Turk Prime Batch Details.png]
+[[Images/Turk Prime Batch Details.png]]
 
 * **Bonus Details**: If the **M Turk/Turk Prime** requests include bonuses paid out to participants, you must attach the spreadsheet detailing the bonuses. On M Turk, under “My Account,” there is a “Transaction History” tab. You can generate the spreadsheet by typing in the date range.
 
