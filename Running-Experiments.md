@@ -36,7 +36,7 @@ After running an approved study, a reimbursement request should be drafted for s
 
 In addition, the following documentation is required for a reimbursement:
 
-* **Batch Details**: If the reimbursement request is for **MTurk/Turk Prime**, you must send screenshots of batch details, saved as a single PDF attachment. See below for two examples, one from MTurk and one from Turk Prime.
+* **Batch Details**: If the reimbursement request is for **MTurk/Turk Prime**, you must send screenshots of batch details. For each survey or survey wave, you should create a separate screenshot of the batch details and save it in PNG format. See below for two examples, one from MTurk and one from Turk Prime.
 
 [[Images/MTurk Batch Details.png]]
 
