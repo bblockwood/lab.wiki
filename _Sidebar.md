@@ -2,3 +2,4 @@
 * [[Project Organization]]
 * [[Task Management]]
 * [[Running Experiments]]
+* [[Resources]]
