@@ -2,5 +2,5 @@
 * [[Project Organization]]
 * [[Task Management]]
 * [[Running Experiments]]
-* [[Wharton HPCC]]
+* [[Wharton High Performance Computing Cluster]]
 * [[Resources]]
