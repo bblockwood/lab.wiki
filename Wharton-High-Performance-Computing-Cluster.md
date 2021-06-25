@@ -22,7 +22,13 @@ For Mac users, the preferred client is the Terminal, which should not require an
 
 **Both**
 
-Then, enter: **ssh *username*@hpcc.<span></span>wharton.<span></span>upenn.edu** (where *username* is your username) and hit enter. Finally, enter your **Wharton password** (which is currently different from your PennKey password, although they may be synchronized sometime in 2021) to connect.
+Then, enter: 
+
+```
+ssh username*@hpcc.wharton.upenn.edu
+```
+
+(where `username` is your username) and hit enter. Finally, enter your **Wharton password** (which is currently different from your PennKey password, although they may be synchronized sometime in 2021) to connect.
 
 More information on accessing the HPCC for both Windows and Mac users can be found [here](https://research-it.wharton.upenn.edu/documentation/access/). Note: these instructions may differ slightly for those not based in the Business Economics and Public Policy department.
 
