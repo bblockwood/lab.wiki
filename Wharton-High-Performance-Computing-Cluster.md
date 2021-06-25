@@ -107,3 +107,26 @@ In order to take advantage of your additional workers, you will need to parallel
 See [here](https://research-it.wharton.upenn.edu/tools/matlab/) for more discussion of MATLAB on the HPCC, and see [here](https://www.mathworks.com/help/parallel-computing/what-is-parallel-computing.html) for more general information about paralleling computing in MATLAB.
 
 Check out the HPCC Training [page](https://research-it.wharton.upenn.edu/documentation/training-basics/) for additional useful tips and tricks.
+
+## Cloning a GitHub Repository
+
+First, you will need to generate an SSH key for authentication purposes (see [here](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh) for more info about connecting to GitHub with SSH). Use the following command to generate a key:
+
+```
+ssh-keygen -t rsa
+```
+
+You can choose a passphrase that you will be required to enter when connecting to GitHub for additional security. The key will be saved at `user/.ssh/id_rsa.pub` in MobaXterm. (If you encounter issues with these commands in MobaXterm, go to Setting -> Configuration -> Terminal and make sure that "Use Windows PATH" is checked under "Local shell settings.")
+
+Next, you will need to add your SSH key to your GitHub account. You can do so at https://github.com/settings/keys by clicking the "New SSH key" button and entering the private key saved in the `id_rsa.pub` file from the previous step (the entire contents of the file constitute the key).
+
+Now, to clone a repository, you can use a command of the following form:
+
+```
+git clone git@github.com:username/reponame
+```
+
+where `username` and `reponame` are used to identify the repository as on GitHub; if you chose a passphrase, you will need to enter it again. The repository will be cloned to your working directory. Once the repository is cloned, you can use all your usual Git commands to modify and get information about the repository (e.g., `git commit`, `git push`, `git log`). You can search this [site](https://git-scm.com/book/en/v2) to learn more about various commands and how to use Git.
+
+
+
