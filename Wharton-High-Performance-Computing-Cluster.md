@@ -4,7 +4,7 @@ To apply for an account, follow the link [here](https://apps.wharton.upenn.edu/r
 
 Note that an RA's account will be linked to a faculty member, so resource limits apply to a faculty member and all of their RA's combined. The current limits (e.g., 64 slots per user with 1 core per slot) are outlined on this [page](https://research-it.wharton.upenn.edu/documentation/).
 
-### Connecting to the HPCC
+### Connecting to the HPCC via the command line
 
 To access the cluster on a network not on Penn's campus, you will first need a VPN to establish a remote connection. Wharton uses the Forticlient VPN software, which can be downloaded [here](https://vpnclient.wharton.upenn.edu/). Instructions on how to download, install and configure, and use the VPN depend on your computer's operating system and can be found [here](https://support.wharton.upenn.edu/help/wharton-vpn).
 
@@ -94,3 +94,7 @@ In order to take advantage of your additional workers, you will need to parallel
 See [here](https://research-it.wharton.upenn.edu/tools/matlab/) for more discussion of MATLAB on the HPCC, and see [here](https://www.mathworks.com/help/parallel-computing/what-is-parallel-computing.html) for more general information about paralleling computing in MATLAB.
 
 Check out the HPCC Training [page](https://research-it.wharton.upenn.edu/documentation/training-basics/) for additional useful tips and tricks.
+
+### Connecting to HPCC with a graphical interface
+
+A graphical interface may sometimes be useful for running certain software. For example, setting up *Rclone* to sync Dropbox folders requires this interface. See [this page on Rclone](https://research-it.wharton.upenn.edu/tools/rclone/) for further details. 
