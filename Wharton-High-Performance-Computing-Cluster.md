@@ -25,7 +25,7 @@ For Mac users, the preferred client is the Terminal, which should not require an
 Then, enter: 
 
 ```
-ssh username*@hpcc.wharton.upenn.edu
+ssh username@hpcc.wharton.upenn.edu
 ```
 
 (where `username` is your username) and hit enter. Finally, enter your **Wharton password** (which is currently different from your PennKey password, although they may be synchronized sometime in 2021) to connect.
