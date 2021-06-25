@@ -1,6 +1,7 @@
 * [[Home]]
 * [[Project Organization]]
 * [[Task Management]]
+* [[GitHub Best Practices]]
 * [[Running Experiments]]
 * [[Wharton High Performance Computing Cluster]]
 * [[Resources]]
