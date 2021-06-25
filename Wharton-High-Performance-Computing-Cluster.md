@@ -1,26 +1,28 @@
-### Applying for an Account
+## Applying for an Account
 
 To apply for an account, follow the link [here](https://apps.wharton.upenn.edu/research_it/apply/). All you need is a PennKey account and a Wharton domain account (i.e., your email ends in wharton.upenn.edu). You can contact research-computing@wharton.upenn.edu with any questions. For more information on how to apply for an account, see the "Getting an Account" [page](https://research-it.wharton.upenn.edu/documentation/getting-an-account/).
 
 Note that an RA's account will be linked to a faculty member, so resource limits apply to a faculty member and all of their RA's combined. The current limits (e.g., 64 slots per user with 1 core per slot) are outlined on this [page](https://research-it.wharton.upenn.edu/documentation/).
 
-### Connecting to the HPCC via the command line
+## Connecting to the HPCC 
+
+### Command line
 
 To access the cluster on a network not on Penn's campus, you will first need a VPN to establish a remote connection. Wharton uses the Forticlient VPN software, which can be downloaded [here](https://vpnclient.wharton.upenn.edu/). Instructions on how to download, install and configure, and use the VPN depend on your computer's operating system and can be found [here](https://support.wharton.upenn.edu/help/wharton-vpn).
 
 Once you have established the necessary network connection, how you connect to the cluster will depend on your computer's operating system.
 
-**Windows**
+#### Windows
 
 For Windows users, the preferred client is MobaXterm (Home Edition). Instructions on how to download MobaXterm can be found [here](https://research-it.wharton.upenn.edu/tools/mobaxterm/). A short instructional video on MobaXterm installation can also be viewed [here](https://www.youtube.com/watch?v=yVI87WyBBfU). 
 
 Once you have MobaXterm installed, open it and click the "Start local terminal" button. 
 
-**Mac**
+#### Mac
 
 For Mac users, the preferred client is the Terminal, which should not require any additional installation (you can do a Spotlight Search for "Terminal" to locate it). 
 
-**Both**
+#### Both
 
 Then, enter: 
 
@@ -32,7 +34,14 @@ ssh username@hpcc.wharton.upenn.edu
 
 More information on accessing the HPCC for both Windows and Mac users can be found [here](https://research-it.wharton.upenn.edu/documentation/access/). Note: these instructions may differ slightly for those not based in the Business Economics and Public Policy department.
 
-### Setting up a Project (Windows)
+### Using a graphical interface
+
+For most work, it is most expedient to use the command line. However, a graphical interface may sometimes be useful for running certain software. For example, setting up *Rclone* to sync Dropbox folders requires this interface. See [this page on Rclone](https://research-it.wharton.upenn.edu/tools/rclone/) for further details. 
+
+
+## Setting up a Project 
+
+### Windows
 
 On MobaXterm, you can view your directories and files on the cluster in the **Sftp** tab in the sidebar (pictured below).
 
@@ -40,7 +49,11 @@ On MobaXterm, you can view your directories and files on the cluster in the **Sf
 
 At the top of the tab are several buttons that will allow you to, e.g., upload or download files from your computer onto the cluster (the up and down arrows, respectively), create new directories (the folder with a plus in the bottom right corner), or delete files (the circle with an X).
 
-### Submitting Jobs
+### Mac
+
+To move files to and from the hpcc home folder, you should use a FTP/SFTP transfer utility. [Cyberduck](https://cyberduck.io) is a good one that is open source and free. 
+
+## Submitting Jobs
 
 To submit a job, you will need two main ingredients: 
 1. A job script: This script is a few lines of code that contain instructions about what you want to be done on the cluster. To create a job script, you can open a code/text editor (like [Atom](https://atom.io/)), write your code, and then save it as a .sh file (to do this in Atom, just append .sh to the end of your file name when saving). Below we have an example of a script that runs the MATLAB file `run_simulations.m` (note that we don't write `.m` in the script), with a few additional options specified. Specifically:
@@ -69,7 +82,7 @@ Other helpful commands include:
 - `cat filename`: This displays the contents of `filename`, which is helpful for reviewing the contents of output files, for example for errors.
 - `qdel jobID`: This deletes the job with ID or name `jobID`. You can view the job IDs or names of your jobs using `qstat`.
 
-### Parallelization in MATLAB
+## Parallelization in MATLAB
 
 With access to the Parallel Computing Toolbox in MATLAB (you will likely have this downloaded by default), you can run operations in parallel using different "workers" in what is called a parallel pool. Each core on your system gives you access to one worker in MATLAB, which can run operations in parallel with other workers in the same pool. Your computer likely has only a few cores, which limits the number of operations you can run in parallel. With the HPCC, you have access to up to 64 cores at a time (and potentially more if you contact research-computing@wharton.upenn.edu to discuss your needs). You can also increase the amount of RAM you have per worker on the HPCC (see the instructions under "Using More RAM" [here](https://research-it.wharton.upenn.edu/documentation/job-management/); the default limit is 1024GB of total RAM).
 
@@ -94,7 +107,3 @@ In order to take advantage of your additional workers, you will need to parallel
 See [here](https://research-it.wharton.upenn.edu/tools/matlab/) for more discussion of MATLAB on the HPCC, and see [here](https://www.mathworks.com/help/parallel-computing/what-is-parallel-computing.html) for more general information about paralleling computing in MATLAB.
 
 Check out the HPCC Training [page](https://research-it.wharton.upenn.edu/documentation/training-basics/) for additional useful tips and tricks.
-
-### Connecting to HPCC with a graphical interface
-
-A graphical interface may sometimes be useful for running certain software. For example, setting up *Rclone* to sync Dropbox folders requires this interface. See [this page on Rclone](https://research-it.wharton.upenn.edu/tools/rclone/) for further details. 
