@@ -18,7 +18,7 @@ Once you have MobaXterm installed, open it and click the "Start local terminal" 
 
 **Mac**
 
-For Mac users, the preferred client is the Terminal, which should not require any additional installation (you can do a Spotlight Search for "Terminal" to locate it). Then, enter: **ssh *username*@hpcc.<span></span>wharton.<span></span>upenn.edu** (where *username* is your username) and hit enter. Finally, enter the Wharton password you usually use (e.g., for your email) to connect.
+For Mac users, the preferred client is the Terminal, which should not require any additional installation (you can do a Spotlight Search for "Terminal" to locate it). Then, enter: **ssh *username*@hpcc.<span></span>wharton.<span></span>upenn.edu** (where *username* is your username) and hit enter. Finally, enter your **Wharton password** (which is currently different from your PennKey password, although they may be synchronized sometime in 2021) to connect.
 
 More information on accessing the HPCC for both Windows and Mac users can be found [here](https://research-it.wharton.upenn.edu/documentation/access/). Note: these instructions may differ slightly for those not based in the Business Economics and Public Policy department.
 
