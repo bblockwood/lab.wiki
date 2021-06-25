@@ -110,7 +110,7 @@ Check out the HPCC Training [page](https://research-it.wharton.upenn.edu/documen
 
 ## Cloning a GitHub Repository
 
-First, you will need to generate an SSH key for authentication purposes (see [here](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh) for more info about connecting to GitHub with SSH). Use the following command to generate a key:
+To connect to GitHub on the cluster, you will first need to generate an SSH key for authentication purposes (see [here](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh) for more info about connecting to GitHub with SSH). Use the following command to generate a key:
 
 ```
 ssh-keygen -t rsa
