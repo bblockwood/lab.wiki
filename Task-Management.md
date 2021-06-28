@@ -32,7 +32,34 @@ The easier your comments on an issue are to digest for the reader, the better. C
 
 When adding images to a comment, it's typically better to drag and drop (i.e., upload) the file to your post rather than use copy and paste. When you upload the file, you can resize it by changing the "width" parameter in the link that's generated for displaying your file.
 
-Also, note that in an ordered list (i.e., a list with numbers), Markdown automates the numbering so even if you don't type 1., 2., 3., your numbers may still render that way. So, preview your comment before posting and make adjustments if necessary. One way to get around this is to replace the periods after your numbers with another character (e.g., / or ,) since it won't be recognized as part of an ordered list.
+Note that in an ordered list (i.e., a list with numbers), Markdown automates the numbering so even if you don't type 1., 2., 3., your numbers may still render that way. So, preview your comment before posting and make adjustments if necessary. One way to get around this is to replace the periods after your numbers with another character (e.g., / or ,) since it won't be recognized as part of an ordered list.
+
+Within a list, you may want to add another level to your list or a paragraph or image below the initial text in your list that's still aligned with the initial list text. In order to have this alignment, you need to precede the text creating the next level of your list, your paragraph, or your image with enough spaces to align the first character of your new list/paragraph/image under the text of the preceding list level, as in the example below.
+
+Code:
+
+```
+1. The first level of the list
+
+   1. The second level of the list
+
+      - The third level of the list
+
+        A paragraph under the list.
+```
+
+Display:
+
+1. The first level of the list
+
+   1. The second level of the list
+
+      - The third level of the list
+
+        A paragraph under the list.
+
+Note that the second `1.` is under the `T` in `The` from the first list level. Similarly, `-` is under the `T` in `The` in the second list level. The `A` starting the paragraph under the third list level is also aligned under the `T` in `The` in the third list level. You can use the same method to align an image under list text.
+
 
 ### Linking to lines of code
 
@@ -40,7 +67,9 @@ You can also link to specific lines of code in a comment. To do so, you will nee
 
 [[Images/Linking to Code.PNG]]
 
-After pasting the copied link into your comment, the code will appear as in the file and serve as a link to the file as well.
+After pasting the copied link into your comment, the code will appear as in the file and serve as a link to the file (once commented or previewed), as in the example below.
+
+[[Images/Example Code Reference.PNG]]
 
 ## Further resources
 
