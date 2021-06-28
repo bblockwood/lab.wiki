@@ -10,8 +10,37 @@ When closing an issue, add a "Summary: ..." message in your closing comments tha
 
 ## Editing LyX files
 
-Conflicts in many files can be resolved manually, using a code editor like BBEdit or Atom, or by using a merge resolution tool like DiffMerge. (Note that if using Atom, you should turn off the default setting to remove whitespace at the end of lines, as this corrupts LyX documents.) However, even under the best of circumstances, merges are annoyin to resolve. To avoid encountering conflicts, it is best to communicate with collaborators to avoid editing the same sections of a file simultaneously.
+Conflicts in many files can be resolved manually, using a code editor like BBEdit or Atom, or by using a merge resolution tool like DiffMerge. (Note that if using Atom, you should turn off the default setting to remove whitespace at the end of lines, as this corrupts LyX documents.) However, even under the best of circumstances, merges are annoying to resolve. To avoid encountering conflicts, it is best to communicate with collaborators to avoid editing the same sections of a file simultaneously.
 
+## More Tips
+
+### Linking to a file
+
+When closing an issue or referencing a version of a file related to a specific commit, you will often want to include a stable link to a file. You can link to any file on GitHub by simply copying and pasting the relevant link into your comment (you can use Command+K on a Mac or Ctrl+K on Windows to add a link to text -- see [here](https://docs.github.com/en/get-started/using-github/keyboard-shortcuts) for more keyboard shortcuts). 
+
+To find the link to a file on `master`, you can go to the "<> Code" tab on the homepage of the repository on github.com, navigate to the file within the site, and then copy the URL once you've arrived at your target file. The link will have the following general form: https://github.com/user/repo/blob/master/path_to_file, where `user` is the owner of the repository, `repo` is the name of the repository, and `path_to_file` is the same path to the file that you would have on your local system from the relevant repository folder. 
+
+For branches other than `master`, you can switch to viewing another branch on the repository homepage by clicking the button above the code that says `master` (the number of branches is listed beside this button) and choosing to view another branch. The link you find to the relevant file would have the name of the branch in place of `master` in the example URL in the preceding paragraph.
+
+The versions of the files that are linked to in the preceding examples, however, will change as commits are made, since the link will always navigate to the most recent version of the file. You can, however, find a stable link to a specific version of a file that's associated with a particular commit. To find the link you need, click the text in the top right corner of the rectangle on the repository homepage that displays the code--the text will read "# commits" where `#` is the total number of commits that have been made. You will then see a list of all commits and can select the relevant one. Opposite of the commit message (on the right-hand side), there will be a "Browse Files" button. After pressing this button, you will be able to navigate through the codebase as it was after that commit was made. You can then find the stable URL associated with your chosen commit by navigating to your target file. In place of `master` or the name of a branch, the URL will have a series of numbers and letters to identify the commit.
+
+Instead of pressing the "Browse Files" button, after clicking on the relevant commit, you will see all of the files changed in that commit and can click the three dots that appear opposite of the name of a file (on the right-hand side) and choose "View file" to navigate directly to a file. You can then copy the URL to obtain a stable link.
+
+### Writing with Markdown
+
+The easier your comments on an issue are to digest for the reader, the better. Creating lists, differentiating code from regular text, and including images can help. See the guides [here](https://guides.github.com/features/mastering-markdown/) and [here](https://docs.github.com/en/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) to learn more about how to format text and media in using Markdown.
+
+When adding images to a comment, it's typically better to drag and drop (i.e., upload) the file to your post rather than use copy and paste. When you upload the file, you can resize it by changing the "width" parameter in the link that's generated for displaying your file.
+
+Also, note that in an ordered list (i.e., a list with numbers), Markdown automates the numbering so even if you don't type 1., 2., 3., your numbers may still render that way. So, preview your comment before posting and make adjustments if necessary. One way to get around this is to replace the periods after your numbers with another character (e.g., / or ,) since it won't be recognized as part of an ordered list.
+
+### Linking to lines of code
+
+You can also link to specific lines of code in a comment. To do so, you will need to generate a unique link that references those lines of code and then paste that link into your comment. To generate the link, navigate to the file of interest (see the "Linking to a file" section above for help with this). Then, highlight the lines of interest. To highlight one line, click on the number of the line on the left-hand side, as in the image below. To highlight a series of lines, click on the first line, hold down the Shift key, and click on the last line in the series. Next, click on the button with three dots that appears to the left of the first line you selected and click "Copy permalink." If you select "Copy lines," the code itself rather than a reference to the code will be copied. The link will have the following general form: https://github.com/user/repo/blob/branch/path_to_file#LXX-LYY, where `XX` is the number of the first selected line and `YY` is the number of the last selected line.
+
+[[Images/Linking to Code.PNG]]
+
+After pasting the copied link into your comment, the code will appear as in the file and serve as a link to the file as well.
 
 ## Further resources
 
