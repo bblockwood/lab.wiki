@@ -8,6 +8,14 @@ Issues should represent defined tasks, evident from the title, like “Standardi
 
 When closing an issue, add a "Summary: ..." message in your closing comments that briefly describes what changes and decisions were made in the issue with stable links to relevant code and files (i.e., not a link to the version on the `master` branch, but to a version associated with a certain commit related to the issue). 
 
+## Posting results in issue threads
+
+Whenever some result (like a screenshot, regression, or a parameter estimate) is posted to a given issue *ZZ* on GitHub, that output should also be saved to a subfolder `issZZ` of the `issues` subfolder (i.e., saved to the corresponding directory `github/issues/issZZ`). A commit should be pushed with the tag `#ZZ` at the front, preferably with a commit message containing a link to the relevant post. For example:
+
+> #21 This commit produces the plots in \[this post](https://github.com/user/repo/issues/21#issuecomment-123456789)
+
+This procedure will make it easy to recreate the result and preserve easy access to it as a project progresses.
+
 ## Editing LyX files
 
 Conflicts in many files can be resolved manually, using a code editor like BBEdit or Atom, or by using a merge resolution tool like DiffMerge. (Note that if using Atom, you should turn off the default setting to remove whitespace at the end of lines, as this corrupts LyX documents.) However, even under the best of circumstances, merges are annoying to resolve. To avoid encountering conflicts, it is best to communicate with collaborators to avoid editing the same sections of a file simultaneously.
