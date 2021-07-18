@@ -10,11 +10,11 @@ When closing an issue, add a "Summary: ..." message in your closing comments tha
 
 ## Posting results in issue threads
 
-Whenever some result (like a screenshot, regression, or a parameter estimate) is posted to a given issue *ZZ* on GitHub, that output should also be saved to a subfolder `issZZ` of the `issues` subfolder (i.e., saved to the corresponding directory `github/issues/issZZ`). A commit should be pushed with the tag `#ZZ` at the front, preferably with a commit message containing a link to the relevant post. For example:
+Whenever some result (like a screenshot, regression, or a parameter estimate) is posted to a given issue *ZZ* on GitHub, that output should also be saved to a subfolder `issZZ` of the `issues` subfolder (i.e., saved to the corresponding directory `github/issues/issZZ`) on the `issZZ` branch. A commit should be pushed with the tag `#ZZ` at the front, preferably with a commit message containing a link to the relevant post. For example:
 
 > #21 This commit produces the plots in \[this post](https://github.com/user/repo/issues/21#issuecomment-123456789)
 
-This procedure will make it easy to recreate the result and preserve easy access to it as a project progresses.
+This procedure will make it easy to recreate the result and preserve access to it as a project progresses. The directory can be deleted when closing the issue.
 
 ## Editing LyX files
 
