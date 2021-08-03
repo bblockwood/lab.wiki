@@ -1,5 +1,10 @@
 We use GitHub issue tracking to document and discuss project-related tasks.
 
+##### Table of contents
+
+[Creating issues](#creating-issues) 
+
+
 ## Creating issues 
 
 Issues should represent defined tasks, evident from the title, like “Standardize citation formatting” (rather than, say, “Citations”). The description should include a brief overview of the goal to be accomplished with this issue. Issues can be assigned to the person most directly responsible for carrying them out, and assignment can be changed over time to reflect whose court the ball is currently in. When creating issues on the GitHub website, remember to tag everyone who might want to see comments relating to the issue. If not specifically addressed in the description of the issue, you can add "cc @user1 @user2 ..." to the end of the description for the issue to automatically subscribe them to updates.
