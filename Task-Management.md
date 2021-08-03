@@ -1,9 +1,17 @@
 We use GitHub issue tracking to document and discuss project-related tasks.
 
-##### Table of contents
+#### Table of contents
 
-[Creating issues](#creating-issues) 
-
+* [Creating issues](#creating-issues) 
+* [Closing issues](#closing-issues) 
+* [Posting results in issue threads](#posting-results-in-issue-threads) 
+* [Writing with Markdown](#writing-with-markdown)
+* [Linking to specific content](#linking-to-specific-content)
+    * [Linking to a file](#linking-to-a-file)
+    * [Linking to an issue post](#linking-to-an-issue-post)
+    * [Linking to lines of code](#linking-to-lines-of-code)
+* [Editing LyX files](#editing-lyx-files)
+* [Further resources](#further-resources)
 
 ## Creating issues 
 
@@ -17,13 +25,7 @@ When closing an issue, add a "Summary: ..." message in your closing comments tha
 
 Whenever some result (like a screenshot, regression, or a parameter estimate) is posted to a given issue *ZZ* on GitHub, that output should also be saved to a subfolder `issZZ` of the `issues` subfolder (i.e., saved to the corresponding directory `github/issues/issZZ`) on the `issZZ` branch. A commit should be pushed with the tag `#ZZ` at the front, with a brief descriptive commit message. This procedure will make it easy to recreate the result and preserve access to it as the project progresses. The directory can be completely overwritten with new output for each subsequent post and deleted when closing the issue (since the output will be accessible via the version history from past commits).
 
-## Editing LyX files
-
-Conflicts in many files can be resolved manually, using a code editor like BBEdit or Atom, or by using a merge resolution tool like DiffMerge. (Note that if using Atom, you should turn off the default setting to remove whitespace at the end of lines, as this corrupts LyX documents.) However, even under the best of circumstances, merges are annoying to resolve. To avoid encountering conflicts, it is best to communicate with collaborators to avoid editing the same sections of a file simultaneously.
-
-## More Tips
-
-### Writing with Markdown
+## Writing with Markdown
 
 The easier your comments on an issue are to digest for the reader, the better. Creating lists, differentiating code from regular text, and including images can help. See the guides [here](https://guides.github.com/features/mastering-markdown/) and [here](https://docs.github.com/en/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) to learn more about how to format text and media in using Markdown.
 
@@ -58,10 +60,11 @@ Display:
 Note that the second `1.` is under the `T` in `The` from the first list level. Similarly, `-` is under the `T` in `The` in the second list level. The `A` starting the paragraph under the third list level is also aligned under the `T` in `The` in the third list level. You can use the same method to align an image under list text.
 
 
-### Linking to specific content
+## Linking to specific content
 
+It is often useful to include in an issue post a link to a *very specific* bit of content. For example, instead of stating that you have added a new figure to the output folder, say that you have added a new figure `here`, with the word `here` perma-linked to that specific file on github. Then any future viewer can easily look at the exact output to which you are referring. Or, if asking a question like "what did you mean in your post above?" it is useful to perma-link the word "above" to the specific post in question. Or if asking about a specific section of code, it is useful to link to those precise lines of code for reference. Etc. Here, we describe a number of methods for linking to specific content. 
 
-#### Linking to a file
+### Linking to a file
 
 When closing an issue or referencing a version of a file related to a specific commit, you will often want to include a stable link to a file. You can link to any file on GitHub by simply copying and pasting the relevant link into your comment (you can use Command+K on a Mac or Ctrl+K on Windows to add a link to text -- see [here](https://docs.github.com/en/get-started/using-github/keyboard-shortcuts) for more keyboard shortcuts). 
 
@@ -73,6 +76,10 @@ The versions of the files that are linked to in the preceding examples, however,
 
 Instead of pressing the "Browse Files" button, after clicking on the relevant commit, you will see all of the files changed in that commit and can click the three dots that appear opposite of the name of a file (on the right-hand side) and choose "View file" to navigate directly to a file. You can then copy the URL to obtain a stable link.
 
+### Linking to an issue post
+
+To link to a specific post in a github issue, click the `...` button in the top right corner of the post, and select "Copy link". 
+
 ### Linking to lines of code
 
 You can also link to specific lines of code in a comment. To do so, you will need to generate a unique link that references those lines of code and then paste that link into your comment. To generate the link, navigate to the file of interest (see the "Linking to a file" section above for help with this). Then, highlight the lines of interest. To highlight one line, click on the number of the line on the left-hand side, as in the image below. To highlight a series of lines, click on the first line, hold down the Shift key, and click on the last line in the series. Next, click on the button with three dots that appears to the left of the first line you selected and click "Copy permalink." If you select "Copy lines," the code itself rather than a reference to the code will be copied. The link will have the following general form: https://github.com/user/repo/blob/branch/path_to_file#LXX-LYY, where `XX` is the number of the first selected line and `YY` is the number of the last selected line.
@@ -82,6 +89,10 @@ You can also link to specific lines of code in a comment. To do so, you will nee
 After pasting the copied link into your comment, the code will appear as in the file and serve as a link to the file (once commented or previewed), as in the example below.
 
 [[Images/Example Code Reference.PNG]]
+
+## Editing LyX files
+
+Conflicts in many files can be resolved manually, using a code editor like BBEdit or Atom, or by using a merge resolution tool like DiffMerge. (Note that if using Atom, you should turn off the default setting to remove whitespace at the end of lines, as this corrupts LyX documents.) However, even under the best of circumstances, merges are annoying to resolve. To avoid encountering conflicts, it is best to communicate with collaborators to avoid editing the same sections of a file simultaneously.
 
 ## Further resources
 
