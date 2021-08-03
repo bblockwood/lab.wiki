@@ -31,4 +31,4 @@ Branches are often helpful for testing changes to code while avoiding conflicts 
 
 - `master`: This is the main branch, which includes the current state of the working project, with all completed work from recent issues.
 - `release`: This branch preserves the codebase that corresponds to the version of the project that is currently being circulated.
-- `iss###`: Branches of this form are created for working on in-progress issues (with corresponding numbers ###) to avoid conflicts. Once all tasks relating to the issue are complete, we first merge `master` into the branch for the issue (to bring it up to date with `master`) and then merge the branch into `master`. Finally, we delete the branch for the issue.
+- `iss##-description`: Branches of this form are created for working on in-progress issues (with corresponding numbers `##`, and a one- or two-word `description`) to avoid conflicts. Once all tasks relating to the issue are complete, we first merge `master` into the branch for the issue (to bring it up to date with `master`) and then merge the branch into `master`. Finally, we delete the branch for the issue.
