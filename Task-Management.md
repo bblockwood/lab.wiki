@@ -18,18 +18,6 @@ Conflicts in many files can be resolved manually, using a code editor like BBEdi
 
 ## More Tips
 
-### Linking to a file
-
-When closing an issue or referencing a version of a file related to a specific commit, you will often want to include a stable link to a file. You can link to any file on GitHub by simply copying and pasting the relevant link into your comment (you can use Command+K on a Mac or Ctrl+K on Windows to add a link to text -- see [here](https://docs.github.com/en/get-started/using-github/keyboard-shortcuts) for more keyboard shortcuts). 
-
-To find the link to a file on `master`, you can go to the "<> Code" tab on the homepage of the repository on github.com, navigate to the file within the site, and then copy the URL once you've arrived at your target file. The link will have the following general form: https://github.com/user/repo/blob/master/path_to_file, where `user` is the owner of the repository, `repo` is the name of the repository, and `path_to_file` is the same path to the file that you would have on your local system from the relevant repository folder. 
-
-For branches other than `master`, you can switch to viewing another branch on the repository homepage by clicking the button above the code that says `master` (the number of branches is listed beside this button) and choosing to view another branch. The link you find to the relevant file would have the name of the branch in place of `master` in the example URL in the preceding paragraph.
-
-The versions of the files that are linked to in the preceding examples, however, will change as commits are made, since the link will always navigate to the most recent version of the file. You can, however, find a stable link to a specific version of a file that's associated with a particular commit. To find the link you need, click the text in the top right corner of the rectangle on the repository homepage that displays the code--the text will read "# commits" where `#` is the total number of commits that have been made. You will then see a list of all commits and can select the relevant one. Opposite of the commit message (on the right-hand side), there will be a "Browse Files" button. After pressing this button, you will be able to navigate through the codebase as it was after that commit was made. You can then find the stable URL associated with your chosen commit by navigating to your target file. In place of `master` or the name of a branch, the URL will have a series of numbers and letters to identify the commit.
-
-Instead of pressing the "Browse Files" button, after clicking on the relevant commit, you will see all of the files changed in that commit and can click the three dots that appear opposite of the name of a file (on the right-hand side) and choose "View file" to navigate directly to a file. You can then copy the URL to obtain a stable link.
-
 ### Writing with Markdown
 
 The easier your comments on an issue are to digest for the reader, the better. Creating lists, differentiating code from regular text, and including images can help. See the guides [here](https://guides.github.com/features/mastering-markdown/) and [here](https://docs.github.com/en/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) to learn more about how to format text and media in using Markdown.
@@ -64,6 +52,21 @@ Display:
 
 Note that the second `1.` is under the `T` in `The` from the first list level. Similarly, `-` is under the `T` in `The` in the second list level. The `A` starting the paragraph under the third list level is also aligned under the `T` in `The` in the third list level. You can use the same method to align an image under list text.
 
+
+### Linking to specific content
+
+
+#### Linking to a file
+
+When closing an issue or referencing a version of a file related to a specific commit, you will often want to include a stable link to a file. You can link to any file on GitHub by simply copying and pasting the relevant link into your comment (you can use Command+K on a Mac or Ctrl+K on Windows to add a link to text -- see [here](https://docs.github.com/en/get-started/using-github/keyboard-shortcuts) for more keyboard shortcuts). 
+
+To find the link to a file on `master`, you can go to the "<> Code" tab on the homepage of the repository on github.com, navigate to the file within the site, and then copy the URL once you've arrived at your target file. The link will have the following general form: https://github.com/user/repo/blob/master/path_to_file, where `user` is the owner of the repository, `repo` is the name of the repository, and `path_to_file` is the same path to the file that you would have on your local system from the relevant repository folder. 
+
+For branches other than `master`, you can switch to viewing another branch on the repository homepage by clicking the button above the code that says `master` (the number of branches is listed beside this button) and choosing to view another branch. The link you find to the relevant file would have the name of the branch in place of `master` in the example URL in the preceding paragraph.
+
+The versions of the files that are linked to in the preceding examples, however, will change as commits are made, since the link will always navigate to the most recent version of the file. You can, however, find a stable link to a specific version of a file that's associated with a particular commit. To find the link you need, click the text in the top right corner of the rectangle on the repository homepage that displays the code--the text will read "# commits" where `#` is the total number of commits that have been made. You will then see a list of all commits and can select the relevant one. Opposite of the commit message (on the right-hand side), there will be a "Browse Files" button. After pressing this button, you will be able to navigate through the codebase as it was after that commit was made. You can then find the stable URL associated with your chosen commit by navigating to your target file. In place of `master` or the name of a branch, the URL will have a series of numbers and letters to identify the commit.
+
+Instead of pressing the "Browse Files" button, after clicking on the relevant commit, you will see all of the files changed in that commit and can click the three dots that appear opposite of the name of a file (on the right-hand side) and choose "View file" to navigate directly to a file. You can then copy the URL to obtain a stable link.
 
 ### Linking to lines of code
 
