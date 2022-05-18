@@ -56,7 +56,7 @@ To move files to and from the hpcc home folder, you should use a FTP/SFTP transf
 ## Submitting Jobs
 
 To submit a job, you will need two main ingredients: 
-1. A job script: This script is a few lines of code that contain instructions about what you want to be done on the cluster. To create a job script, you can open a code/text editor (like [Atom](https://atom.io/)), write your code, and then save it as a .sh file (to do this in Atom, just append .sh to the end of your file name when saving). Below we have an example of a script that runs the MATLAB file `run_simulations.m` (note that we don't write `.m` in the script), with a few additional options specified. Specifically:
+1. A job script: This script is a few lines of code that contain instructions about what you want to be done on the cluster. To create a job script, you can open a code/text editor (like [Atom](https://atom.io/) or [BBEdit](https://www.barebones.com/products/bbedit/index.html)), write your code, and then save it as a .sh file (to do this in Atom, just append .sh to the end of your file name when saving). Below we have an example of a script that runs the MATLAB file `run_simulations.m` (note that we don't write `.m` in the script), with a few additional options specified. Specifically:
    - `-N simulations_test` names the job `simulations_test`
    - `-j y` joins the output and error files (when the job is complete, a file is outputted to your working directory that shows what would have appeared in the MATLAB command window; the file will have a name like `simulations_test.o#######`).
 
