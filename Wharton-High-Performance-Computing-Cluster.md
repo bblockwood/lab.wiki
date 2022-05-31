@@ -104,7 +104,7 @@ delete(mypool);
 
 In order to take advantage of your additional workers, you will need to parallelize some components of your code. One common way to parallelize your code is to replace a `for` loop with a `parfor` loop in your MATLAB code (see [here](https://www.mathworks.com/help/parallel-computing/what-is-parallel-computing.html) for the `parfor` documentation). In a `parfor` loop, each loop runs in parallel rather than in sequence, which means that every `for` loop cannot be converted into a `parfor` loop. For example, a `for` loop that takes the output of the previous loop as an input in the next loop would not work as a `parfor` loop.
 
-See [here](https://research-it.wharton.upenn.edu/tools/matlab/) for more discussion of MATLAB on the HPCC, and see [here](https://www.mathworks.com/help/parallel-computing/what-is-parallel-computing.html) for more general information about paralleling computing in MATLAB.
+See [here](https://research-it.wharton.upenn.edu/tools/matlab/) for more discussion of MATLAB on the HPCC, and see [here](https://www.mathworks.com/help/parallel-computing/what-is-parallel-computing.html) for more general information about parallel computing in MATLAB.
 
 Check out the HPCC Training [page](https://research-it.wharton.upenn.edu/documentation/training-basics/) for additional useful tips and tricks.
 
