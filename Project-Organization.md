@@ -37,7 +37,7 @@ Dropbox is used for sharing notes, records, background literature, and other sha
       * Contains all raw data, including a file README.txt which lists all data and sources for replicability.
     * intermediate/
   * literature/
-    * *Contains papers for shared reference, please use the naming convention “Authors_Date_AbbreviatedJournal.pdf” such as “Saez_2001_ReStud.pdf”.* 
+    * *Contains papers for shared reference, please use the naming convention “Authors Date AbbreviatedJournal "Short Title".pdf” such as “Saez 2001 RES "Using Elasticities to Derive Optimal Income Tax Rates".pdf”.* 
   * notes/
     * Contains notes from meetings and other reference material. I prefer to use Google Docs for these, to allow remote contemporaneous editing. In that case, a web bookmarklet can be placed in the folder. 
 
