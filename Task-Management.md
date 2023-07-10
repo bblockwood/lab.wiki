@@ -23,7 +23,7 @@ When closing an issue, add a "Summary: ..." message in your closing comments tha
 
 ## Posting results in issue threads
 
-Whenever some result (like a screenshot, regression, or a parameter estimate) is posted to a given issue *ZZ* on GitHub, that output should also be saved to a subfolder `issZZ` of the `issues` subfolder (i.e., saved to the corresponding directory `github/issues/issZZ`) on the `issZZ` branch. A commit should be pushed with the tag `#ZZ` at the end, with a brief descriptive commit message. This procedure will make it easy to recreate the result and preserve access to it as the project progresses. The directory can be completely overwritten with new output for each subsequent post and deleted when closing the issue (since the output will be accessible via the version history from past commits).
+Whenever some result (like a screenshot, regression, or a parameter estimate) is posted to a given issue *ZZ* on GitHub, that output should also be saved to a subfolder `issZZ` of the `issues` subfolder (i.e., saved to the corresponding directory `github/issues/issZZ`) on the `issZZ` branch. A commit message should include the tag `#ZZ` at the end, with a brief descriptive message. This procedure will make it easy to recreate the result and preserve access to it as the project progresses. The directory can be completely overwritten with new output for each subsequent post and deleted when closing the issue (since the output will be accessible via the version history from past commits).
 
 ## Writing with Markdown
 
