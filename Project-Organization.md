@@ -44,7 +44,7 @@ Dropbox is used for sharing notes, records, background literature, and other sha
 ## Shared documents on Google Docs
 Projects often spawn a great deal of documentation (meeting notes, draft surveys, lit reviews, etc.). We will use Google Docs for such documentation. Please use [this template](https://docs.google.com/document/d/1-LR3A2JFhklWdeNislNsY_s_j4P0ovQrYIyHX5ctKCk/edit#) for all gdoc notes. 
 
-Google docs should be saved in dropbox (typically dropbox/notes) as web locations. On a Mac, you can just drag the web address into a folder and it auto-generates a .webloc bookmark link. However, PCs cannot open .webloc files, so if working with PC users, instead use the cross-platform filetype .url.
+Google docs should be saved in dropbox (typically dropbox/notes) as web locations. On a PC, you can just drag the web address into a folder and it auto-generates a .url bookmark link while Mac users can also just drag the web address into a folder, but it will auto-generate a .webloc bookmark link. PCs cannot open .webloc files, so if you are on a Mac and and working with PC users, instead use the cross-platform filetype .url.
 
 A shell script to convert .webloc -> .url is available [here](https://github.com/flagsoft/webloc2url). Drop the folder in Applications, then in Terminal, cd to the desired high-level directory, then execute webloc2url.sh and all the .webloc files contained in that directory (or subdirectories) will be duplicated to .url files. For example: 
 ```
