@@ -25,6 +25,8 @@ Each project is organized around a GitHub repository, which is used for [[Task M
         * `figures/`
   * `notes/`
     * Contains notes from meetings and other reference material. I prefer to use Google Docs for these, to allow remote contemporaneous editing. In that case, a web bookmarklet can be placed in the folder. 
+  * `README.md`
+    * *Contains details for coauthors and RAs about project organization, data sources, etc. As project matures to submission/replication package stage, should be updated to something like the [AEA's Replication README template](https://social-science-data-editors.github.io/template_README/).*
   * `references/`
     * *Contains papers or other documentation for shared reference, please use the naming convention “Authors Date AbbreviatedJournal "Short Title".pdf” such as “Saez 2001 RES Using Elasticities to Derive Optimal Income Tax Rates.pdf”.* 
   * `writeup/`
