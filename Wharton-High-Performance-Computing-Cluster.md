@@ -2,13 +2,13 @@
 
 To apply for an account, follow the link [here](https://apps.wharton.upenn.edu/research_it/apply/). All you need is a PennKey account and a Wharton domain account (i.e., your email ends in wharton.upenn.edu). You can contact research-computing@wharton.upenn.edu with any questions. For more information on how to apply for an account, see the "Getting an Account" [page](https://research-it.wharton.upenn.edu/documentation/getting-an-account/).
 
-Note that an RA's account will be linked to a faculty member, so resource limits apply to a faculty member and all of their RA's combined. The current limits (e.g., 64 slots per user with 1 core per slot) are outlined on this [page](https://research-it.wharton.upenn.edu/documentation/).
+Note that an RA's account will be linked to a faculty member, so resource limits apply to a faculty member and all of their RA's combined. The current limits (e.g., 64 slots per user with 1 core per slot) are outlined on this [page](https://research-it.wharton.upenn.edu/documentation/). If you will be using the HPCC (also referred to as HPC3) for multiple faculty member's research, you must be using the correct faculty member's account when using resources for their jobs. After you have applied for your account and it has been approved, email research-computing@wharton.upenn.edu to get set up with the other faculty members.
 
 ## Connecting to the HPCC 
 
 ### Command line
 
-To access the cluster on a network not on Penn's campus, you will first need a VPN to establish a remote connection. Wharton uses the Forticlient VPN software, which can be downloaded [here](https://vpnclient.wharton.upenn.edu/). Instructions on how to download, install and configure, and use the VPN depend on your computer's operating system and can be found [here](https://support.wharton.upenn.edu/help/wharton-vpn).
+To access the cluster, whether on Penn's campus or at home, you will first need a VPN to establish a remote connection. Wharton uses the Forticlient VPN software, which can be downloaded [here](https://vpnclient.wharton.upenn.edu/). Instructions on how to download, install and configure, and use the VPN depend on your computer's operating system and can be found [here](https://support.wharton.upenn.edu/help/wharton-vpn).
 
 Once you have established the necessary network connection, how you connect to the cluster will depend on your computer's operating system.
 
@@ -27,10 +27,10 @@ For Mac users, the preferred client is the Terminal, which should not require an
 Then, enter: 
 
 ```
-ssh username@hpcc.wharton.upenn.edu
+ssh username@hpc3.wharton.upenn.edu
 ```
 
-(where `username` is your username) and hit enter. Finally, enter your **Wharton password** (which is currently different from your PennKey password, although they may be synchronized sometime in 2021) to connect.
+(where `username` is your username) and hit enter. Finally, enter your PennKey password to connect. If you are on Windows and using MobaXterm, your password will _not_ display as you type it.
 
 More information on accessing the HPCC for both Windows and Mac users can be found [here](https://research-it.wharton.upenn.edu/documentation/access/). Note: these instructions may differ slightly for those not based in the Business Economics and Public Policy department.
 
