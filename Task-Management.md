@@ -29,6 +29,8 @@ Whenever some result (like a screenshot, regression, or a parameter estimate) is
 
 The easier your comments on an issue are to digest for the reader, the better. Creating lists, differentiating code from regular text, and including images can help. See the guide [here](https://guides.github.com/features/mastering-markdown/) to learn more about how to format text and media in using Markdown.
 
+Markdown also supports LaTeX-style formatting for mathematical expressions, which is useful if you need to include equations or symbols in your comments. See the guide [here](https://ashki23.github.io/markdown-latex.html#latex) to learn how to denote LaTeX-style equations and mathematical notation in Markdown.
+
 When adding images to a comment, it's typically better to drag and drop (i.e., upload) the file to your post rather than use copy and paste. When you upload the file, you can resize it by changing the "width" parameter in the link that's generated for displaying your file.
 
 Note that in an ordered list (i.e., a list with numbers), Markdown automates the numbering so even if you don't type 1., 2., 3., your numbers may still render that way. So, preview your comment before posting and make adjustments if necessary. One way to get around this is to replace the periods after your numbers with another character (e.g., / or ,) since it won't be recognized as part of an ordered list.
