@@ -27,7 +27,7 @@ Whenever some result (like a screenshot, regression, or a parameter estimate) is
 
 ## Writing with Markdown
 
-The easier your comments on an issue are to digest for the reader, the better. Creating lists, differentiating code from regular text, and including images can help. See the guides [here](https://guides.github.com/features/mastering-markdown/) and [here](https://docs.github.com/en/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) to learn more about how to format text and media in using Markdown.
+The easier your comments on an issue are to digest for the reader, the better. Creating lists, differentiating code from regular text, and including images can help. See the guide [here](https://guides.github.com/features/mastering-markdown/) to learn more about how to format text and media in using Markdown.
 
 When adding images to a comment, it's typically better to drag and drop (i.e., upload) the file to your post rather than use copy and paste. When you upload the file, you can resize it by changing the "width" parameter in the link that's generated for displaying your file.
 
