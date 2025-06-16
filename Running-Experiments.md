@@ -4,7 +4,7 @@ We sometimes use tools like Qualtrics and TurkPrime to run online experiments.
 [TurkPrime](https://www.turkprime.com) is a wrapper around Amazon's Mechanical Turk platform. Log into it using the "Sign in with Amazon" button, using the credentials for Ben's dedicated Amazon MTurk account.
 
 ## Protocol for getting reimbursed
-The Wharton Behavioral Lab (WBL) provides additional funding support for running experiments, but requires a specific approval protocol. WBL's protocol involves two steps: (1) **requesting pre-approval to run a study** and (2) **submitting a reimbursement request**.
+The Wharton Behavioral Lab (WBL) provides additional funding support for running experiments, but requires a specific approval protocol. WBL's protocol involves two steps: (1) **requesting pre-approval to run a study** and (2) **submitting a reimbursement request**. More information about this process, including where to submit pre-approval and reimbursement requests, can be found [here](https://wbl.wharton.upenn.edu/researchers/online-special-panels/).
 
 ### Requesting pre-approval
 
