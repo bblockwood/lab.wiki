@@ -2,11 +2,11 @@
 
 To apply for an account, follow the link [here](https://apps.wharton.upenn.edu/research_it/apply/). All you need is a PennKey account and a Wharton domain account (i.e., your email ends in wharton.upenn.edu). You can contact research-computing@wharton.upenn.edu with any questions. For more information on how to apply for an account, see the "Getting an Account" [page](https://research-it.wharton.upenn.edu/documentation/getting-an-account/).
 
-Note that an RA's account will be linked to a faculty member, so resource limits apply to a faculty member and all of their RA's combined. The current limits (e.g., 64 slots per user with 1 core per slot) are outlined on this [page](https://research-it.wharton.upenn.edu/documentation/). If you will be using the HPCC (also referred to as HPC3) for multiple faculty member's research, you must be using the correct faculty member's account when using resources for their jobs. After you have applied for your account and it has been approved, email research-computing@wharton.upenn.edu to get set up with the other faculty members.
+<a name="register-info"></a>Note that an RA's account will be linked to a faculty member, so resource limits apply to a faculty member and all of their RA's combined. The current limits (e.g., 64 slots per user with 1 core per slot) are outlined on this [page](https://research-it.wharton.upenn.edu/documentation/).
 
-## Connecting to the HPCC 
+## Connecting to the HPCC (also referred to as HPC3)
 
-### Command line
+### Terminal
 
 To access the cluster, whether on Penn's campus or at home, you will first need a VPN to establish a remote connection. Wharton uses the Forticlient VPN software, which can be downloaded [here](https://vpnclient.wharton.upenn.edu/). Instructions on how to download, install and configure, and use the VPN depend on your computer's operating system and can be found [here](https://support.wharton.upenn.edu/help/wharton-vpn).
 
@@ -36,7 +36,7 @@ More information on accessing the HPCC for both Windows and Mac users can be fou
 
 ### Using a graphical interface
 
-For most work, it is most expedient to use the command line. However, a graphical interface may sometimes be useful for running certain software. For example, setting up *Rclone* to sync Dropbox folders requires this interface. See [this page on Rclone](https://research-it.wharton.upenn.edu/tools/rclone/) for further details. 
+For most work, it is most expedient to use the terminal. However, a graphical interface may sometimes be useful for running certain software. For example, setting up *Rclone* to sync Dropbox folders requires this interface. See [this page on Rclone](https://research-it.wharton.upenn.edu/tools/rclone/) for further details. 
 
 
 ## Setting up a Project 
@@ -56,16 +56,17 @@ To move files to and from the hpcc home folder, you should use a FTP/SFTP transf
 ## Submitting Jobs
 
 To submit a job, you will need two main ingredients: 
-1. A job script: This script is a few lines of code that contain instructions about what you want to be done on the cluster. To create a job script, you can open a code/text editor (like [Atom](https://atom.io/) or [BBEdit](https://www.barebones.com/products/bbedit/index.html)), write your code, and then save it as a .sh file (to do this in Atom, just append .sh to the end of your file name when saving). Below we have an example of a script that runs the MATLAB file `run_simulations.m` (note that we don't write `.m` in the script), with a few additional options specified. Specifically:
+1. A job script: This script is a few lines of code that contain instructions about what you want to be done on the cluster. To create a job script, you can open a code/text editor (like [Atom](https://atom.io/), [BBEdit](https://www.barebones.com/products/bbedit/index.html)) or [VS Code](https://code.visualstudio.com/), write your code, and then save it as a .sh file (to do this in Atom, just append .sh to the end of your file name when saving). Below we have an example of a script that runs the MATLAB file `run_simulations.m` (note that we don't write `.m` in the script), with a few additional options specified. Specifically:
    - `-N simulations_test` names the job `simulations_test`
    - `-j y` joins the output and error files (when the job is complete, a file is outputted to your working directory that shows what would have appeared in the MATLAB command window; the file will have a name like `simulations_test.o#######`).
+   - `-P ProfessorTeamName` uses the resources of a specific faculty member's allotted RAM for this job. **This is required if you are submitting a job for a faculty member who is not the same as the faculty member to which your account is linked (i.e. the faculty member you [registered](#register-info) your account with) in order to use the proper resources to run your job**. Ask the faculty member what their HPCC team name is to use in place of `ProfessorTeamName` in your bash file. If you are using an [interactive session](https://research-it.wharton.upenn.edu/documentation/#interactive_access) for a different faculty member, you must put `-P ProfessorTeamName` after the `qlogin` command to use their resources.
+
 
    When saving your file, make sure it has Unix (not Windows) line endings. In Atom, check to make sure `LF` rather than `CRLF` is displaying at the bottom of the window (you can see `LF` displaying in the image below). If `CRLF` is displaying, simply click it and choose the `LF` option.
 
    A list of additional options can be found under the "More `qsub` Options" heading on this [page](https://research-it.wharton.upenn.edu/documentation/job-management/).
 
-
-   [[Images/Atom.PNG]]
+   [[Images/VSCode_example.PNG]]
 
 2. The code that you want to run: This code needs to be accessible on the cluster. In MobaXterm, this means uploading the file you need to the correct location. In the example above, `run_simulations` is in the working directory, so we don't need to specify a path to it. To change your working directory, use the `cd path` command where `path` is the path of the directory you want relative to your current working directory. 
 
