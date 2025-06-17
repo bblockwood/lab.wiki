@@ -83,7 +83,9 @@ Other helpful commands include:
 - `cat filename`: This displays the contents of `filename`, which is helpful for reviewing the contents of output files, for example for errors.
 - `qdel jobID`: This deletes the job with ID or name `jobID`. You can view the job IDs or names of your jobs using `qstat`.
 
-## Parallelization in MATLAB
+## Parallelization
+
+### Parallelization in MATLAB
 
 With access to the Parallel Computing Toolbox in MATLAB (you will likely have this downloaded by default), you can run operations in parallel using different "workers" in what is called a parallel pool. Each core on your system gives you access to one worker in MATLAB, which can run operations in parallel with other workers in the same pool. Your computer likely has only a few cores, which limits the number of operations you can run in parallel. With the HPCC, you have access to up to 64 cores at a time (and potentially more if you contact research-computing@wharton.upenn.edu to discuss your needs). You can also increase the amount of RAM you have per worker on the HPCC (see the instructions under "Using More RAM" [here](https://research-it.wharton.upenn.edu/documentation/job-management/); the default limit is 1024GB of total RAM).
 
@@ -106,6 +108,30 @@ delete(mypool);
 In order to take advantage of your additional workers, you will need to parallelize some components of your code. One common way to parallelize your code is to replace a `for` loop with a `parfor` loop in your MATLAB code (see [here](https://www.mathworks.com/help/parallel-computing/what-is-parallel-computing.html) for the `parfor` documentation). In a `parfor` loop, each loop runs in parallel rather than in sequence, which means that every `for` loop cannot be converted into a `parfor` loop. For example, a `for` loop that takes the output of the previous loop as an input in the next loop would not work as a `parfor` loop.
 
 See [here](https://research-it.wharton.upenn.edu/tools/matlab/) for more discussion of MATLAB on the HPCC, and see [here](https://www.mathworks.com/help/parallel-computing/what-is-parallel-computing.html) for more general information about parallel computing in MATLAB.
+
+### Parallelization in STATA
+
+To run a STATA script as an array job, you just need to specify the number of tasks you would like to run in parallel along with the amount of memory used for each task at the top of the bash file. You can do this in the following way:
+
+```
+#!/bin/bash
+#$ -t 1-100
+#$ -l m_mem_free=5G
+
+stata-se test_parallel_script.do $SGE_TASK_ID
+```
+- `-t 1-100 ` sets the number of tasks to run. This will run 100 scripts with task IDs of 1 to 100.
+- `-l m_mem_free=5G` sets the amount of memory per task. This will allocate 5GB of RAM per task.
+- `$SGE_TASK_ID` gives the task ID to STATA if you would like to use it as an argument. You can get the task ID from the bash script and store it as a local in STATA in the following way:
+
+```
+* Get the task ID from the bash script
+args task_id
+* Store it as a local
+local array_day = `task_id'
+```
+
+Many of the same principles described above for MATLAB apply to Stata as well. In particular, when working with array jobs in Stata on the HPCC, be mindful that increasing the number of tasks may cost additional overhead and does not always lead to proportionally reduced runtime. It is often useful to experiment with different array sizes or consider running multiple separate jobs in parallel. Also note that each project team is limited to 1024GB of total RAM across all jobs and individual compute hosts are capped at 240GB, so, for example, submitting a 100-task array job requesting 50GB per task will result in only 20 tasks running concurrently, with the rest queued until resources free up. Refer to the same recommendations above when evaluating how best to distribute your Stata workloads across resources.
 
 Check out the HPCC Training [page](https://research-it.wharton.upenn.edu/documentation/training-basics/) for additional useful tips and tricks.
 
