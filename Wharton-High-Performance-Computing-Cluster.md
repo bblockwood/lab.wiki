@@ -56,17 +56,17 @@ To move files to and from the hpcc home folder, you should use a FTP/SFTP transf
 ## Submitting Jobs
 
 To submit a job, you will need two main ingredients: 
-1. A job script: This script is a few lines of code that contain instructions about what you want to be done on the cluster. To create a job script, you can open a code/text editor (like [Atom](https://atom.io/), [BBEdit](https://www.barebones.com/products/bbedit/index.html)) or [VS Code](https://code.visualstudio.com/), write your code, and then save it as a .sh file (to do this in Atom, just append .sh to the end of your file name when saving). Below we have an example of a script that runs the MATLAB file `run_simulations.m` (note that we don't write `.m` in the script), with a few additional options specified. Specifically:
+1. A job script: This script is a few lines of code that contain instructions about what you want to be done on the cluster. To create a job script, you can open a code/text editor (like [Atom](https://atom.io/), [BBEdit](https://www.barebones.com/products/bbedit/index.html)) or [VS Code](https://code.visualstudio.com/), write your code, and then save it as a .sh file (to do this in Atom or VS Code, just append .sh to the end of your file name when saving). Below we have an example of a script that runs the MATLAB file `run_simulations.m` (note that we don't write `.m` in the script), with a few additional options specified. Specifically:
    - `-N simulations_test` names the job `simulations_test`
    - `-j y` joins the output and error files (when the job is complete, a file is outputted to your working directory that shows what would have appeared in the MATLAB command window; the file will have a name like `simulations_test.o#######`).
    - `-P ProfessorTeamName` uses the resources of a specific faculty member's allotted RAM for this job. **This is required if you are submitting a job for a faculty member who is not the same as the faculty member to which your account is linked (i.e. the faculty member you [registered](#register-info) your account with) in order to use the proper resources to run your job**. Ask the faculty member what their HPCC team name is to use in place of `ProfessorTeamName` in your bash file. If you are using an [interactive session](https://research-it.wharton.upenn.edu/documentation/#interactive_access) for a different faculty member, you must put `-P ProfessorTeamName` after the `qlogin` command to use their resources.
 
 
-   When saving your file, make sure it has Unix (not Windows) line endings. In Atom, check to make sure `LF` rather than `CRLF` is displaying at the bottom of the window (you can see `LF` displaying in the image below). If `CRLF` is displaying, simply click it and choose the `LF` option.
+   When saving your file, make sure it has Unix (not Windows) line endings. In Atom or VS Code, check to make sure `LF` rather than `CRLF` is displaying at the bottom of the window (you can see `LF` displaying in the image below). If `CRLF` is displaying, simply click it and choose the `LF` option.
 
    A list of additional options can be found under the "More `qsub` Options" heading on this [page](https://research-it.wharton.upenn.edu/documentation/job-management/).
 
-   [[Images/VSCode_example.PNG]]
+   [[Images/VSCode_example.png]]
 
 2. The code that you want to run: This code needs to be accessible on the cluster. In MobaXterm, this means uploading the file you need to the correct location. In the example above, `run_simulations` is in the working directory, so we don't need to specify a path to it. To change your working directory, use the `cd path` command where `path` is the path of the directory you want relative to your current working directory. 
 
