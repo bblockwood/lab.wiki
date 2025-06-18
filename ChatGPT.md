@@ -35,6 +35,8 @@ A prompt is a text, image, audio, data, or document input that initiates a conve
 
 Prompting is often an iterative process. You might begin with a rough idea of what you need, review the model's response, and then revise your prompt to sharpen the focus or add clarity. For research-related queries, this might mean refining the scope of a literature summary, rephrasing a complex question, or adding background information on the topic. Whether you're looking for clean code, an explanation of a concept, or help organizing technical content, thoughtful prompt construction is key to getting high-quality results.
 
+For additional information on prompt engineering, go [here](https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt).
+
 ### ChatGPT "hallucinations"
 
 ChatGPT is a generative model, not a factual database. Because of this, it will sometimes produce an output that *sounds plausible but is incorrect*. This is sometimes referred to as ChatGPT "hallucinating." 
@@ -54,3 +56,5 @@ Once you enter your question and select “Run deep research” under the "Tools
 The output will include a written report, along with citations and links to sources so you can verify or follow up on any claims. You can also attach files (such as PDFs or spreadsheets) to give more context.
 
 Note that deep research can only access publicly available information. It cannot access subscription-based content or private databases. If you’re working with paywalled or proprietary sources, you’ll need to provide that content manually.
+
+For additional information on ChatGPT Deep Research, go [here](https://help.openai.com/en/articles/10500283-deep-research-faq).
