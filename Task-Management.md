@@ -17,13 +17,19 @@ We use GitHub issue tracking to document and discuss project-related tasks.
 
 Issues should represent defined tasks, evident from the title, like “Standardize citation formatting” (rather than, say, “Citations”). The description should include a brief overview of the goal to be accomplished with this issue. Issues can be assigned to the person most directly responsible for carrying them out, and assignment can be changed over time to reflect whose court the ball is currently in. When creating issues on the GitHub website, remember to tag everyone who might want to see comments relating to the issue. If not specifically addressed in the description of the issue, you can add "cc @user1 @user2 ..." to the end of the description for the issue to automatically subscribe them to updates.
 
+## Working on issues
+
+Unless otherwise instructed, any code work pertaining to an issue should be performed on an issue-specific branch created for the purpose, with a name like `iss12-add-date-fixed-effects` or something similarly descriptive. 
+
+Whenever some result (like a screenshot, regression, or a parameter estimate) is posted to a given issue *ZZ* on GitHub, the commit that produced that output should also be pushed to GitHub in the `issZZ` branch. The commit message should include the tag `#ZZ` at the end, with a brief descriptive message. If the output is something that does not otherwise appear in the paper—such as an experimental screenshot or parameter value—that output should be saved to the repository's subdirectory `issues/issZZ`. This procedure will make it easy to replicate the result and preserve access to it as the project progresses. The directory can be completely overwritten with new output for each subsequent post and deleted when closing the issue, because the output will be accessible via the version history from past commits, and via the links auto-posted on the github issue.
+
+When the issue work is completed and ready to be merged into `main`, the assignee should create a pull request whose title tags the issue number (e.g., "Add date fixed effects (#12)") which will then automatically link that pull request to the issue where this work has been documented. Add a pull request memo very briefly summarizing what the PR accomplishes. Extensive documentation is not necessary, since one can always refer to the linked issue for more discussion and information. But if there are any specific things the PI should review when glancing at the pull request, that should be mentioned in the PR memo. The PI will then review the PR and merge into `main`. 
+
+
 ## Closing issues
 
 When closing an issue, add a "Summary: ..." message in your closing comments that briefly describes what changes and decisions were made in the issue with stable links to relevant code and files (i.e., not a link to the version on the `main` branch, but to a version associated with a certain commit related to the issue). 
 
-## Posting results in issue threads
-
-Whenever some result (like a screenshot, regression, or a parameter estimate) is posted to a given issue *ZZ* on GitHub, the commit that produced that output should also be pushed to GitHub in the `issZZ` branch. The commit message should include the tag `#ZZ` at the end, with a brief descriptive message. If the output is something that does not otherwise appear in the paper—such as an experimental screenshot or parameter value—that output should be saved to the repository's subdirectory `issues/issZZ`. This procedure will make it easy to replicate the result and preserve access to it as the project progresses. The directory can be completely overwritten with new output for each subsequent post and deleted when closing the issue, because the output will be accessible via the version history from past commits, and via the links auto-posted on the github issue.
 
 ## Writing with Markdown
 
