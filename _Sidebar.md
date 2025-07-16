@@ -4,6 +4,6 @@
 * [[GitHub Best Practices]]
 * [[Running Experiments]]
 * [[Wharton High Performance Computing Cluster]]
-* [[Replicability Best Practices]]
 * [[ChatGPT]]
+* [[Replicability Best Practices]]
 * [[Resources]]
