@@ -56,3 +56,6 @@ Each time you re-run your Stata code and regenerate `scalars.tex`, these values 
 
 **Note:** One thing that requires a bit of care: escape characters (`\`) can behave differently across platforms. This can affect how the LaTeX commands are written to the `.tex` file by your Stata code and can lead to errors in your LaTeX document.   
  * To handle this efficiently, consider using a program that checks the operating system and writes the output in a cross-platform-safe way.
+
+
+> Ready to put this into practice? You can find an implemented example of this approach in [this repository](https://github.com/bblockwood/training). The training provides hands-on practice with the GitHub workflow and familiarizes you with the GitHub interface. It also includes the piping process demonstrated in the attached `.do` and `.tex` file.
