@@ -29,6 +29,10 @@ scalar meanage = r(mean)
 latex_nc meanage
 ```
 
+**Note:** The command name passed to `latex_nc` should consist __only of letters__ with no special characters or numbers. For example, `meanage` is a valid name, but `mean_age` or `mean_age_2025` may lead to errors. 
+
+
+
 ### 2. After running the Stata code, open the generated `scalars.tex` file to ensure it contains the correct LaTeX commands.
 
 For example, if the mean of `age` is 25, the file should look like this:
@@ -36,6 +40,9 @@ For example, if the mean of `age` is 25, the file should look like this:
 ```latex
 \newcommand{\meanage}{25}
 ```
+**Note:** Make sure that the `\newcommand` in the `.tex` file has __only one backslash__ (`\`) before `newcommand` and the command name (e.g. `\meanage`).
+* If you see two backslashes (e.g., `\\newcommand{\meanage}{25}`, this likely means Stata interpreted your string with one too many escape characters. In that case, try modifying the `program define` section to use a single backslash in the `local command` line: `local command "\newcommand{...`. Be aware that behavior might vary slightly across operating systems, so you may need to experiment to find what works best in your environment.
+
 
 ### 3. Use the Scalars in Your LaTeX Document
 
